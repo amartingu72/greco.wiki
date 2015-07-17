@@ -12,7 +12,7 @@
 * Chrome para Android.
 
 ## Administrador
-[Creación de una cuenta de administrador](./Creación-de-una-cuenta-de-administrador)
+[Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
 
 ## Sites
 
