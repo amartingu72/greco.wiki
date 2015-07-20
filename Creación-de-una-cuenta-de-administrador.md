@@ -23,4 +23,4 @@
 5.- Si al pulsar "Seguir" aparece una comprobación fallida, se queda en la misma página y muestra una lista con todos los errores detectados.
 
 **Pos condiciones**
-Indicamos que se ha creado el administrador, dando la posibilidad de crear una nueva comunidad.
+Indicamos que se ha creado el administrador y dejamos el usuario con login hecho en la aplicación.
