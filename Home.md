@@ -1,3 +1,10 @@
+
+
+## Administrador
+[Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
+
+## Sites
+
 ##  Entorno
 
 ### Resoluciones 
@@ -10,9 +17,3 @@
 * Chrome
 * IE
 * Chrome para Android.
-
-## Administrador
-[Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
-
-## Sites
-
