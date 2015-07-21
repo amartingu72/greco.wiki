@@ -19,8 +19,11 @@
 - La contraseña coincide con las confirmación de contraseña. Ambas deben contener, al menos, un carácter alfanumérico.
 6. Damos de alta al  nuevo administrador.
 
-**Flujo alternativo: Comprobaciones fallidas**
-5.- Si al pulsar "Seguir" aparece una comprobación fallida, se queda en la misma página y muestra una lista con todos los errores detectados.
+**Flujo alternativo 01: ** El email ya existe.
+5. Indicar que el email ya fue registrado anterioridad y solicitar que vuelva a la página de inicio y solicite una nueva contraseña. 
+
+**Flujo alternativo 02: ** Fallo en cualquier otra comprobación de las señaladas en el flujo principal.
+5. Si al pulsar "Seguir" aparece una comprobación fallida, se queda en la misma página y muestra una lista con todos los errores detectados.
 
 **Pos condiciones**
 Indicamos que se ha creado el administrador y dejamos el usuario con login hecho en la aplicación.
