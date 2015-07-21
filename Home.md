@@ -1,9 +1,9 @@
 
 
 ## Administrador
-[Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
-[Login de administrador](Login-de-administrador)
-[Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
++ [Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
++ [Login de administrador](Login-de-administrador)
++ [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 
 ## Sites
 
