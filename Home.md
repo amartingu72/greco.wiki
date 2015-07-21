@@ -2,11 +2,12 @@
 
 ## Administrador
 + [Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
-+ [Login de administrador](Login-de-administrador)
++ [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 
 ## Sites
-
++ [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
++ [Login](Login-de-miembro)
 ##  Entorno
 
 ### Resoluciones 
