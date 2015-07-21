@@ -1,12 +1,17 @@
 **Precondiciones**
-Un usuario accesde a un sitio correspondiente a una comunidad y pulsa en la opción para suscribirse.
+Un usuario accede a un sitio correspondiente a una comunidad y pulsa en la opción para suscribirse.
 
 **Flujo principal** El usuario nunca ha creado una cuenta en el sistema.
 1. Introduce los siguientes datos:
-+ Dirección de correo. Límite 64 caractere. Obligatorio. Único.
-+ Nickname
++ email. Debe tener un formato [car]@[car].[car]* y ser único como administrador ya que será el identificador de usuario para hacer login. Límite: 64 caracteres alfanuméricos. Obligatorio
++ Nickname. Límite 32 caracteres alfanuméricos.
++ Descripción del usuario. Límite:256 cararacteres alfanuméricos.
++ Contraseña. Límite: 16 caracteres alfanuméricos.
++ Confirmar contraseña. Límite: 16 caracteres alfanuméricos.
++ Información de registro. Es específica de comunidad sobre la que solicita registro. Su utilidad es dar al administrador un criterio para aceptar o rechazar sus suscripción.
 
-**Flujo principal** El usuario ya tiene una cuenta en el sistema bien como administrador bien como miembro de otras comunidad.
+**Flujo alternativo 01** El usuario ya tiene una cuenta en el sistema bien como administrador bien como miembro de esta u otras comunidades.
+Indicamos al usuario que su cuenta ha sido reconocida, que vuelva al sistema y haga login.
 
-
-**Poscondicione**
+**Poscondiciones**
+Se indica al usuario que su solicitud ha sido envidada y que se le notificará por correo sobre la resolución. También podrá comprobar sus estado accediendo a la comunidad con el usuario creado.
