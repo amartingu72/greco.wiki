@@ -1,5 +1,5 @@
 **Precondiciones**
-
+Ninguna.
 
 **Flujo principal**
 
