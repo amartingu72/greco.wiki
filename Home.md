@@ -1,7 +1,7 @@
 
 
 ## Administrador
-+ [Creación de una cuenta de administrador](Creación-de-una-cuenta-de-administrador)
++ [Crear una cuenta](Creación-de-una-cuenta)
 + [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 
