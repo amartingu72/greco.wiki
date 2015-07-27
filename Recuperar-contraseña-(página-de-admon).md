@@ -6,8 +6,7 @@ El usuario abre la URL de la consola y selecciona recuperar contraseña.
 1. Se solicita una dirección de correo electrónico.
 3. El sistema confirma que corresponde a un usuario que existe.
 2. Envía un correo con:
-+ Nickname
-+ Comunidades (nombre, código postal y paíos), de la cuales es miembro o adminisrtador.
++ Comunidades (nombre, código postal y paíos), de la cuales es miembro o adminisrtador y cuyos accesos se verán alterados.
 + Nueva contraseña: cadena alfanumérica generada de forma aleatoria.
 
 **Flujo alternativo 01** Formato de correo no válido
