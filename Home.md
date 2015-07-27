@@ -21,3 +21,6 @@
 * Chrome
 * IE
 * Chrome para Android.
+
+### Testing manual
+Olvido de contraseña. Validar el envío de correo.
