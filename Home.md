@@ -4,6 +4,7 @@
 + [Crear una cuenta](Creación-de-una-cuenta)
 + [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
++ [Crear una comunidad](Crear-una-comunidad)
 
 ## Sites
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
