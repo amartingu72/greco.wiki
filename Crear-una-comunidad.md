@@ -4,7 +4,8 @@ Un usuario ha accedido a la consola de administración y ha seleccionado crear u
 
 **Flujo principal**
 
-Introduce los siguientes valores
+Introduce los siguientes valores:
+
 1. Nombre de la comunidad. Obligatorio. Límite: 32 caracteres alfanuméricos. No se considerarán blancos al principio ni al final.
 2. Indicador de comunidad activa o no activa. Solo podrán suscribirse miembros y operar sobre ella (hacer reservas) cuando la comunidad esté activa.
 3. Código postal. Obligatorio. 5 caracteres numéricos.
