@@ -4,9 +4,19 @@ Un usuario ha accedido a la consola de administración y ha seleccionado crear u
 
 **Flujo principal**
 
+Introduce los siguientes valores
+1. Nombre de la comunidad. Obligatorio. Límite: 32 caracteres alfanuméricos. No se considerarán blancos al principio ni al final.
+2. Indicador de comunidad activa o no activa. Solo podrán suscribirse miembros y operar sobre ella (hacer reservas) cuando la comunidad esté activa.
+3. Código postal. Obligatorio. 5 caracteres numéricos.
+4. País. Obligatorio. El usuario seleccionará el correspondiente de una lista. Valor por defecto: según ubicación equipo desde el que se lanza el explorador.
+5. Notas. Opcional. Límite: 256 caracteres alfanuméricos.
+6. El sistema comprueba que la combinación nombre+código+país postal es única y crea la comunidad.
+
 **Flujo alternativo 01** Comunidad ya existe
 
+Se indicará que la comunidad ya existe dentro del código postal y país indicado, solicitando al usuario que revise dichos campos.
 
 Poscondiciones
+
 Tras pulsar el botón "Seguir", la comunidad queda creada y lista para añadir recursos.
 
