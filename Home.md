@@ -1,12 +1,18 @@
+## Actores
 
+**Usuario**: cualquier persona que desee utilizar nuestro sistema de reservas.
 
-## Administrador
+**Administrador**: usuario que crea una comunidad o que ha sido promovido a administrador dentro de una comunidad. Puede crear nuevos recursos o modificar atributos de una comunidad.
+
+**Miembro** o suscriptor: cualquier usuario suscrito a una comunidad. La suscripción tiene dos fases: solicitud por parte de un usuario y aceptación por parte de un administrador de la comunidad.
+
+## Consola principal
 + [Crear una cuenta](Creación-de-una-cuenta)
 + [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
 
-## Sites
+## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
 + [Login](Login-de-miembro)
 
