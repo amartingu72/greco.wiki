@@ -17,6 +17,7 @@ Miembro
 Nótese que un administrador puede cambiarse el rol a sí mismo.
 
 **Flujo alternativo 01** Cambio de miembro a administrador.
+
 1. El administrador cambia el rol del usuario.
 2. Al usuario modificado le aparecerá la comunidad en su lista de comunidades administradas la próxima vez que acceda a la consola.
 
