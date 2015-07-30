@@ -21,6 +21,11 @@
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
 + [Login](Login-de-miembro)
 
+## Tareas del sistema
++ Eliminar comunidades desactivadas.
++ Eliminar pre-reservas expiradas.
++ Volcar y eliminar reservas antiguas.
+
 ##  Entorno
 
 ### Resoluciones 
