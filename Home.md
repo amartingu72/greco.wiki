@@ -22,7 +22,7 @@
 + [Login](Login-de-miembro)
 
 ## Tareas del sistema
-+ Eliminar comunidades desactivadas.
++ Eliminar comunidades inactivadas.
 + Eliminar pre-reservas expiradas.
 + Volcar y eliminar reservas antiguas.
 
