@@ -20,6 +20,7 @@
 + [Editar recurso](Editar-recurso)
 + [Eliminar recurso](Eliminar-recurso)
 + [Eliminar comunidad](Eliminar-comunidad)
++ [Listar suscripciones](Listar-suscripciones)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
