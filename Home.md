@@ -21,6 +21,7 @@
 + [Eliminar recurso](Eliminar-recurso)
 + [Eliminar comunidad](Eliminar-comunidad)
 + [Listar suscripciones](Listar-suscripciones)
++ [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
