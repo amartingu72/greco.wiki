@@ -12,6 +12,7 @@
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
 + [Editar comunidad](Editar-comunidad)
++ [Crear recurso](Crear-recurso)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
