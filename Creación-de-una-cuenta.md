@@ -3,20 +3,22 @@ Ninguna.
 
 **Flujo principal**
 
-1. Accedemos a la web de administración.
-2. Pulsamos "Empezamos"
-3. Introducir los siguientes datos:
+Accedemos a la web de administración.
+Pulsamos "Empezamos"
+Introducir los siguientes datos:
 + email. Debe tener un formato [car]*@[car]*.[car]* y ser único como administrador ya que será el identificador de usuario para hacer login. Límite: 64 caracteres alfanuméricos. Obligatorio. Único
 + Nickname. Límite 32 caracteres alfanuméricos. Obligatorio. Único.
 + Descripción del usuario. Límite:256 cararacteres alfanuméricos.
 + Contraseña. Límite: 16 caracteres alfanuméricos.
 + Confirmar contraseña. Límite: 16 caracteres alfanuméricos.
-4. Pulsar "Seguir"
-5. Se realizan las siguientes comprobaciones:
-- El correo tiene que tener un valor y en el formato esperado.
-- El nickname debe contener, al menos, un caracter alfanumérico.
-- La contraseña coincide con las confirmación de contraseña. Ambas deben contener, al menos, un carácter alfanumérico.
-6. Damos de alta al  nuevo administrador.
+
+Pulsar "Seguir"
+Se realizan las siguientes comprobaciones:
++ El correo tiene que tener un valor y en el formato esperado.
++ El nickname debe contener, al menos, un caracter alfanumérico.
++ La contraseña coincide con las confirmación de contraseña. Ambas deben contener, al menos, un carácter alfanumérico.
+
+Damos de alta al  nuevo administrador.
 
 **Flujo alternativo 01:** El email ya existe.
 
