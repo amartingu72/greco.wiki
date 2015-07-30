@@ -23,6 +23,7 @@
 + [Listar suscripciones](Listar-suscripciones)
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
++ [Expulsar miembro](Expulsar-miembro)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
