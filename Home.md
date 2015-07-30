@@ -10,6 +10,8 @@
 
 ## Consola principal
 + [Crear una cuenta](Creación-de-una-cuenta)
++ [Eliminar cuenta](Eliminar-cuenta)
++ [Editar cuenta](Editar-cuenta)
 + [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
