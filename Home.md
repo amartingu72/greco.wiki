@@ -15,6 +15,7 @@
 + [Crear recurso](Crear-recurso)
 + [Editar recurso](Editar-recurso)
 + [Eliminar recurso](Eliminar-recurso)
++ [Eliminar comunidad](Eliminar-comunidad)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
