@@ -5,8 +5,9 @@ Nota: la diferencia del cambio de estado (ver caso de uso [Cambiar rol de suscri
 
 
 **Flujo principal** 
-El sistema solicita confirmación.
-El usuario ya no tendrá acceso a la comunidad. 
+
+1. El sistema solicita confirmación.
+2. El usuario ya no tendrá acceso a la comunidad. 
 
 **Poscondiciones**
 Se enviará una notificación al miembro expulsado.
