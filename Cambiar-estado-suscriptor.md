@@ -1,0 +1,7 @@
+**Precondiciones**
+
+
+
+**Flujo principal**
+
+**Poscondiciones**
