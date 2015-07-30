@@ -11,6 +11,7 @@
 + [Login](Login-de-administrador)
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
++ [Editar comunidad](Editar-comunidad)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
