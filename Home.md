@@ -6,6 +6,8 @@
 
 **Miembro** o suscriptor: cualquier usuario suscrito a una comunidad. La suscripción tiene dos fases: solicitud por parte de un usuario y aceptación por parte de un administrador de la comunidad.
 
+**Sistema** El propio sistema tendrá disparadores que desatarán tareas de mantenimiento. El actor sistema representa esta situación.
+
 ## Consola principal
 + [Crear una cuenta](Creación-de-una-cuenta)
 + [Login](Login-de-administrador)
@@ -24,7 +26,8 @@
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
 + Eliminar pre-reservas expiradas.
-+ Volcar y eliminar reservas antiguas.
++ Eliminar reservas antiguas.
++ Volcar reservas antiguas.
 
 ##  Entorno
 
