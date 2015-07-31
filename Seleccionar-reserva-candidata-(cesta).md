@@ -1,12 +1,13 @@
 **Precondiciones**
-Un miembro de una comunidad hace login en la página de comunidad y accede a la opción de selección de reservas candidatas.
+Un miembro de una comunidad hace login en la página de comunidad y ha realizado una consulta para ver la disponibilidad de un tipo de recurso en un momento dado. Ver caso de uso [Consultar disponibilidad](Consultar-disponibilidad).
 
-Nota: El procedimiento de reserva se estructura en dos paso:
+Nota: El procedimiento de reserva se estructura en dos pasos:
 
-1. Selección de todas las reservas a realizar (cesta).
-2. Confirmación de la cesta. Es en ese momento donde se hacen efectivas las reservas. La cesta se confirma como un todo.
+1 Carga un cesta con todas las reservas que desee realizar.
+2 Confirma la cesta.
 
 **Flujo principal**
+El usuario selecciona la reser
 
 
 **Flujo alternativo 01**
