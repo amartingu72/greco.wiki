@@ -12,7 +12,7 @@ El usuario introduce los siguientes valores:
 
 Cada intervalo de tiempo tiene como amplitud la unidad mínima reservable. Empiezan en la primera hora disponible y son consecutivos hasta la hora de fin. 
 
-Cada intervalo deberá señalar de alguna manera su estado, que podrá ser:
+Cada intervalo, además, deberá señalar de alguna manera su estado, que podrá ser:
 
 + Reservado
 + En mi cesta.
