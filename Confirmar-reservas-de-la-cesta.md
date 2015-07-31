@@ -11,5 +11,12 @@ Las reservas de la cesta pasan al estado "Reservado".
 3. El sistema actualizará la cesta.
 4. El usuario podrá confirmar de nuevo o actualizar su cesta sumando o eliminando pre-reservas.
 
+**Flujo alternativo 02** Reservas de la cesta pasadas
+
+1. El sistema detecta que alguna de las pre-reservas de la cesta corresponden a intervalos de tiempo cuya fecha de fin es posterior al momento actual.
+2. El sistema avisará de esta situación al usuario.
+3. El sistema actualizará la cesta.
+4. El usuario podrá confirmar de nuevo o actualizar su cesta sumando o eliminando pre-reservas.
+
 **Poscondiciones**
 Las reservas quedan confirmadas y actualizará la lista de reservas activas. Ver caso de uso [Consultar reservas](Consultar-reservas)
