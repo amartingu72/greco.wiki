@@ -24,6 +24,7 @@
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
++ [Eliminar reserva candidata](Eliminar-reserva-candidata)
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
