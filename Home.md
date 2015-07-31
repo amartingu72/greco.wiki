@@ -35,6 +35,7 @@
 + [Consultar cesta](Consultar-cesta)
 + [Consultar reservas](Consultar-reservas)
 + [Cancelar reserva](Cancelar-reserva)
++ [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
 
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
