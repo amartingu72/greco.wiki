@@ -34,7 +34,7 @@
 + [Eliminar reserva candidata (cesta)](Eliminar-reserva-candidata)
 + [Consultar cesta](Consultar-cesta)
 + [Consultar reservas](Consultar-reservas)
-+ [Eliminar reserva](Eliminar-reserva)
++ [Cancelar reserva](Cancelar-reserva)
 
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
