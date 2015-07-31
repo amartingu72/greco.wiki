@@ -12,4 +12,4 @@ Las reservas de la cesta pasan al estado "Reservado".
 4. El usuario podrá confirmar de nuevo o actualizar su cesta sumando o eliminando pre-reservas.
 
 **Poscondiciones**
-Las reservas quedan confirmadas y actualizará la lista de reservas activas.
+Las reservas quedan confirmadas y actualizará la lista de reservas activas. Ver caso de uso [Consultar reservas](Consultar-reservas)
