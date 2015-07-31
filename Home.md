@@ -29,7 +29,7 @@
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
-+ [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata)
++ [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))
 
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
