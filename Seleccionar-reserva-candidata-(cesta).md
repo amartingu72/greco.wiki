@@ -17,4 +17,4 @@ Puede que desde que hizo la búsqueda hasta el momento en que seleccione el inte
 El sistema deberá detectar esta situación e indicar al miembro que la reserva que desea incluir en su cesta ya fue incluida en la cesta de otro y, por tanto, no está disponible.
 
 **Poscondiciones**
-La cesta incluirá una nueva pre-reserva, que se sumará a las ya realizadas con anterioridad. El sistema deberá guardar la fecha y hora en que se ha realizado la reserva que pueda eliminar aquellas que hayan expirado por exceder el tiempo en cesta.
+La cesta incluirá una nueva pre-reserva, que se sumará a las ya realizadas con anterioridad. El sistema deberá guardar la fecha y hora en que se ha realizado la reserva que pueda eliminar aquellas que hayan expirado por exceder el tiempo en cesta. Ver caso de uso [Eliminar pre-reservas expiradas.](Eliminar-pre-reservas-expiradas.)
