@@ -24,13 +24,15 @@
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
-+ [Eliminar reserva candidata](Eliminar-reserva-candidata)
+
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
 + [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))
++ [Eliminar reserva candidata](Eliminar-reserva-candidata)
++ [Consultar cesta](Consultar-cesta)
 
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
