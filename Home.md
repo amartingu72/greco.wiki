@@ -31,9 +31,10 @@
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
 + [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))
-+ [Eliminar reserva candidata](Eliminar-reserva-candidata)
++ [Eliminar reserva candidata (cesta)](Eliminar-reserva-candidata)
 + [Consultar cesta](Consultar-cesta)
 + [Consultar reservas](Consultar-reservas)
++ [Eliminar reserva](Eliminar-reserva)
 
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
