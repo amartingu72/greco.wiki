@@ -37,6 +37,10 @@
 + [Cancelar reserva](Cancelar-reserva)
 + [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
 
+## Requisitos no funcionales
+**Gestión de zonas horarias**
+Independientemente de la zona horaria del explorador o del servidor de aplicaciones, la zona horaria que se verá en el explorador será la correspondiente a la comunidad que se esté utilizando en ese momento (site), o que se esté administrando (consola). En este último caso, se tendrá que tener en cuenta que cualquier tipo de informe saldrá en hora local a la comunidad.
+
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
 + Eliminar pre-reservas expiradas.
