@@ -41,6 +41,9 @@
 **Gestión de zonas horarias**
 Independientemente de la zona horaria del explorador o del servidor de aplicaciones, la zona horaria que se verá en el explorador será la correspondiente a la comunidad que se esté utilizando en ese momento (site), o que se esté administrando (consola). En este último caso, se tendrá que tener en cuenta que cualquier tipo de informe saldrá en hora local a la comunidad.
 
+**Expiración de preservas**
+Las pre-reservas expirarán transcurrido un periodo de 15 minutos (configurado en MySQL con un EVENT). Pasado ese tiempo se eliminará de base de datos sin tener que dar aviso alguno al miembro de la comunidad que reservó.
+
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
 + Eliminar pre-reservas expiradas.
