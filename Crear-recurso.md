@@ -14,6 +14,9 @@ El administrador introduce los siguientes datos:
 + Mínimo tiempo reservable. Este tiempo será la unidad de reserva (la reserva solicitada deberá ser múltiplo de esta cantidad).
 + Máximo tiempo reservable.
 + Unidad de tiempo máximo y mínimo. Será un valor seleccionable: horas, minutos o días.
++ Días de la semana que está disponible: lunes, martes, ... , domingo. 
+
+Nota: un recurso se considera no disponible si no tiene disponibilidad ningún día de la semana.
 
 El sistema realiza las siguientes comprobaciones:
 
