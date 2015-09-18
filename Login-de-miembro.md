@@ -7,6 +7,7 @@ El usuario accede a una página de comunidad e introduce email y contraseña
 1. El sistema comprueba que coincide usuario y contraseña y que el usuario es un miembro aceptado para esa comunidad.
 2. El usuario accede a las opciones de la comunidad.
 
+
 **Flujo alternativo** El usuario solicitó membresía pero aún no ha sido aprobada.
 
 1. El sistema comprueba que coincide usuario y contraseña y al detectar que su solicitud de miembro no hay sido aún aceptada, muestra un mensaje indicando que lo intente más tarde.
@@ -21,3 +22,4 @@ El usuario accede a una página de comunidad e introduce email y contraseña
 **Poscondiciones**
 
 Si el login se realiza con éxito, se deja mensaje en el log. También en el caso de envío de suscripción.
+Una vez hecho login, el usuario, ademas de las opciones podrá ver los recursos de la comunidad y sus características. No se mostrarán los recursos que no tengan, al menos, un día reservable.
