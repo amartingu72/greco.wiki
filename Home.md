@@ -28,6 +28,7 @@
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
++ [Baja](Baja-de-miembro)
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
 + [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))
