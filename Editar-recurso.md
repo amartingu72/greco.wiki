@@ -13,13 +13,14 @@ El administrador podrá modificar los siguientes datos:
 + Hora de fin de disponibilidad.
 + Mínimo tiempo reservable. Este tiempo será la unidad de reserva (la reserva solicitada deberá ser múltiplo de esta cantidad).
 + Máximo tiempo reservable.
-+ Unidad de tiempo máximo y mínimo. Será un valor seleccionable: horas, minutos o días.
++ Unidad de tiempo máximo y mínimo. Será un valor seleccionable: horas o minutos.
 
 El sistema realiza las siguientes comprobaciones:
 
 + El nombre del recurso debe ser único en el ámbito de la comunidad.
 + La hora de inicio de disponibilidad no puede ser posterior a la de fin.
 + El tiempo máximo reservable debe ser múltiplo del tiempo mínimo.
++ El máximo de horas reservable no puede superar las 24 horas.
 
 Si supera las comprobaciones, el recurso se añade a la lista de recursos pre-modificados. Recordar que el recurso solo se crea cuando el usuario pulsa "guardar comunidad".
 
