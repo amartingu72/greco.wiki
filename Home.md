@@ -37,6 +37,7 @@
 + [Consultar reservas](Consultar-reservas)
 + [Cancelar reserva](Cancelar-reserva)
 + [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
++ [Histórico de mis resevas](Historico-de-mis-reservas)
 
 ## Requisitos no funcionales
 **Gestión de zonas horarias**
