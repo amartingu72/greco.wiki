@@ -24,7 +24,8 @@
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
-+ [Reservas](Reservas)
++ [Consultar reservas](Reservas)
++ [Cancelar reserva](Cancelar-reserva)
 
 
 ## Sitio de comunidad
@@ -38,7 +39,7 @@
 + [Consultar reservas](Consultar-reservas)
 + [Cancelar reserva](Cancelar-reserva)
 + [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
-+ [Histórico de mis resevas](Historico-de-mis-reservas)
++ [Histórico de mis reservas](Historico-de-mis-reservas)
 
 ## Requisitos no funcionales
 **Gestión de zonas horarias**
