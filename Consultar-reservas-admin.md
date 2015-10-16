@@ -13,6 +13,11 @@ El administrador introduce un criterio de selección de reservas de su comunidad
 
 Aparece un listado correspondiente al filtro indicado con las siguientes columnas.
 
++ Fecha (día, mes, año).
++ Nombre del recurso.
++ Descripción del tipo de recurso.
++ Hora de inicio y fin de reserva.
+
 
 
 
