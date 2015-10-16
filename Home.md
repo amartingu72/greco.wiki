@@ -24,7 +24,7 @@
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
-+ [Consultar reservas](Reservas)
++ [Consultar reservas](Consultar-reservas_admin)
 + [Cancelar reserva](Cancelar-reserva)
 
 
