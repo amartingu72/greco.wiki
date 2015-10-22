@@ -17,6 +17,7 @@ Aparece un listado correspondiente al filtro indicado con las siguientes columna
 + Nombre del recurso.
 + Descripción del tipo de recurso.
 + Hora de inicio y fin de reserva.
++ Indicador de si la reserva está confirmada o sigue en carrito.
 
 
 
