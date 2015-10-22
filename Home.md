@@ -25,7 +25,7 @@
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
 + [Consultar reservas](Consultar-reservas-admin)
-+ [Cancelar reserva](Cancelar-reserva)
++ [Cancelar reserva](Cancelar-reserva-admin)
 
 
 ## Sitio de comunidad
