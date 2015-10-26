@@ -40,6 +40,7 @@
 + [Cancelar reserva](Cancelar-reserva)
 + [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
 + [Histórico de mis reservas](Historico-de-mis-reservas)
++ [Mensaje a administradores](Mensaje-a-administradores)
 
 ## Requisitos no funcionales
 **Gestión de zonas horarias**
