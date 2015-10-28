@@ -14,4 +14,5 @@ Un usuario accede a un sitio correspondiente a una comunidad y pulsa en la opci�
 Indicamos al usuario que su cuenta ha sido reconocida, que vuelva al sistema y haga login.
 
 **Poscondiciones**
-Se indica al usuario que su solicitud ha sido envidada y que se le notificará por correo sobre la resolución. También podrá comprobar sus estado accediendo a la comunidad con el usuario creado.
+Se indica al usuario que su solicitud ha sido envidada y que se le notificará por correo sobre la resolución. También podrá comprobar su estado accediendo a la comunidad con el usuario creado. 
+Si la comunidad tiene activada la suscripción inmediata (sin necesidad de que sea aprobada por un administrador), el correo de activación se generará inmediatamente.
