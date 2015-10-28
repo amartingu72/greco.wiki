@@ -10,8 +10,9 @@ Introduce los siguientes valores:
 2. Indicador de comunidad activa o no activa. Solo podrán suscribirse miembros y operar sobre ella (hacer reservas) cuando la comunidad esté activa.
 3. Código postal. Obligatorio. 5 caracteres numéricos.
 4. País. Obligatorio. El usuario seleccionará el correspondiente de una lista. Valor por defecto: según ubicación equipo desde el que se lanza el explorador.
-5. Notas. Opcional. Límite: 256 caracteres alfanuméricos.
-6. El sistema comprueba que la combinación nombre+código+país postal es única y crea la comunidad.
+5. Tipo de suscripción: indica si la suscripción es inmediata o requiere la aprobación de un administrador de la comunidad.
+6. Notas. Opcional. Límite: 256 caracteres alfanuméricos.
+7. El sistema comprueba que la combinación nombre+código+país postal es única y crea la comunidad.
 
 **Flujo alternativo 01** Comunidad ya existe
 
