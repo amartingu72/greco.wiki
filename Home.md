@@ -49,6 +49,9 @@ Independientemente de la zona horaria del explorador o del servidor de aplicacio
 **Expiración de preservas**
 Las pre-reservas expirarán transcurrido un periodo de 15 minutos (configurado en MySQL con un EVENT). Pasado ese tiempo se eliminará de base de datos sin tener que dar aviso alguno al miembro de la comunidad que reservó.
 
+**Aceptación de cookies**
+Según la LSSI, la primera vez que se llame a la URL del sistema (site o consola), desde un explorador concreto, deberemos avisar del uso de cookies. Si es usuario acepta, no volverá a mostrarse. 
+
 ## Tareas del sistema
 + Eliminar comunidades inactivadas.
 + Eliminar pre-reservas expiradas.
