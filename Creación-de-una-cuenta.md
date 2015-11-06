@@ -11,12 +11,18 @@ Introducir los siguientes datos:
 + Descripción del usuario. Límite:256 cararacteres alfanuméricos.
 + Contraseña. Límite: 16 caracteres alfanuméricos.
 + Confirmar contraseña. Límite: 16 caracteres alfanuméricos.
++ Indicar si se desea o no recibir correo con contenido publicitario. Por defecto, no.
++ Enlace a términos y condiciones (aviso legal) y confirmación de que los ha leído y acepta.
++ Captcha.
+
 
 Pulsar "Seguir"
 Se realizan las siguientes comprobaciones:
 + El correo tiene que tener un valor y en el formato esperado.
 + El nickname debe contener, al menos, un caracter alfanumérico.
 + La contraseña coincide con las confirmación de contraseña. Ambas deben contener, al menos, un carácter alfanumérico.
++ El usuario debe marcar obligatoriamente una opción que indique que está de acuerdo con los términos y condiciones para poder continuar.
++ Captcha válido.
 
 Damos de alta al  nuevo administrador.
 
