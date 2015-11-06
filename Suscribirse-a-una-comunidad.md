@@ -9,6 +9,9 @@ Un usuario accede a un sitio correspondiente a una comunidad y pulsa en la opci�
 + Contraseña. Límite: 16 caracteres alfanuméricos.
 + Confirmar contraseña. Límite: 16 caracteres alfanuméricos.
 + Información de registro. Es específica de comunidad sobre la que solicita registro. Su utilidad es dar al administrador un criterio para aceptar o rechazar sus suscripción.
++ Indicar si se desea o no recibir correo con contenido publicitario. Por defecto, no.
++ Enlace a términos y condiciones (aviso legal) y confirmación de que los ha leído y acepta. Es obligatorio aceptar para continuar.
++ Captcha.
 
 **Flujo alternativo 01** El usuario ya tiene una cuenta en el sistema bien como administrador bien como miembro de esta u otras comunidades.
 Indicamos al usuario que su cuenta ha sido reconocida, que vuelva al sistema y haga login.
