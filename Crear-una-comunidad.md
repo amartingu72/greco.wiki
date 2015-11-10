@@ -2,6 +2,8 @@
 
 Un usuario ha accedido a la consola de administración y ha seleccionado crear una nueva comunidad.
 
+Nota. Para evitar abusos, un usuario solo puede ser administrador de 20 comunidades simultaneamente. Esto implica que si el usuario ya administra 20 comunidades o más, no podrá crear una nueva comunidad.
+
 **Flujo principal**
 
 Introduce los siguientes valores:
