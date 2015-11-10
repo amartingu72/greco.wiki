@@ -2,6 +2,8 @@
 
 Un usuario ha hecho login en la consola, ha seleccionado editar una comunidad de la que es administrador y selecciona crear un nuevo recurso.
 
+Una comunidad solo podrá tener, como máximo, 30 recursos.
+
 **Flujo principal**
 
 El administrador introduce los siguientes datos:
