@@ -1,6 +1,8 @@
 **Precondiciones**
 Un miembro ha accedido a su web de comunidad, tiene pre-reservas en su cesta y selecciona confirmarlas.
 
+El número de reservas activas (periodos futuros), no pueden superar las 20.
+
 **Flujo principal**
 Las reservas de la cesta pasan al estado "Reservado".
 
