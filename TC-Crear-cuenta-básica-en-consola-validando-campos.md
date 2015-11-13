@@ -1,5 +1,5 @@
 **Descripción**
-Crea una cuenta con valores límite. Hace saltar las validaciones en cada campo.
+Crea una cuenta con valores límite. Hace saltar las validaciones en cada campo.  
 **Parámetros**  
 No procede.
 
@@ -16,6 +16,13 @@ No procede.
 + Email: 1234567890123456789012345678901234567890123456789012345678@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 8. Introducimos:
 + Email: 123456789012345678901234567890123456789012345678901234567@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email no indicará nada ya que se es correcto.
+9. Introducimos nickname: ab123456789012345678901234567890000 >> Solo nos deja introducir 16 caracteres.
+10. Pulsamos Seguir. >> Aparecen mensajes indicando que debe introducir una contraseña. Además indica que debe demostrar que no es un robot y que no ha aceptado los términos y condiciones. La página no avanza.
+
+
+
+
+Comprobamos de nuevo con email único y nickname único.
 
 
 
