@@ -9,14 +9,9 @@
 **Sistema** El propio sistema tendrá disparadores que desatarán tareas de mantenimiento. El actor sistema representa esta situación.
 
 ## Consola principal
-+ [Crear una cuenta](Creación-de-una-cuenta)
-++ TC Crear cuenta básica en consola
-**email**: amartingu72@gmail.com
-**nickname**: amartingu72
-**pwd**:a
-**publicidad**: si
-++ TC Crear cuenta en consola validando campos
-
++ [Crear una cuenta](Creación-de-una-cuenta)  
+[TC Crear cuenta básica en consola](TC-Crear-cuenta-básica-en-consola) (email, nickname, pwd, publicidad)  
+[TC Crear cuenta básica en consola validando campos](TC-Crear-cuenta-básica-en-consola-validando-campos) (email, nickname, pwd, publicidad)  
 + [Eliminar cuenta](Eliminar-cuenta)
 + [Editar cuenta](Editar-cuenta)
 + [Login](Login-de-administrador)
