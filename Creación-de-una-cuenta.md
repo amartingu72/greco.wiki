@@ -34,4 +34,4 @@ Indicar que el email ya fue registrado anterioridad y solicitar que vuelva a la 
 Si al pulsar "Seguir" aparece una comprobación fallida, se queda en la misma página y muestra una lista con todos los errores detectados.
 
 **Pos condiciones**
-Indicamos que se ha creado el administrador y dejamos el usuario con login hecho en la aplicación.
+El sistema indicamos que se ha creado el usuario y ofrece la posibilidad de crear una comuninidad.
