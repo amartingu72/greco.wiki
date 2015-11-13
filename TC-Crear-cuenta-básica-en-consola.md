@@ -16,9 +16,8 @@
 + Confirmar que no soy un robot.
 + Marcar que he leído los términos y condiciones.
 
-y pulsamos Seguir. >> Aparece el mensaje de bienvenida y propone la creación de una nueva comunidad.
+y pulsamos Seguir. >> Aparece el mensaje de bienvenida y propone la creación de una nueva comunidad. Comprobamos que estos valores coinciden con los que aparecen en la edición de cuenta.
 
-** Poscondiciones **
-Accedemos a la consola con el usuario indicado y accedemos a los datos de la cuenta. Los valores deben coincidir con los introducidos.
+
 
 
