@@ -10,6 +10,13 @@
 
 ## Consola principal
 + [Crear una cuenta](Creación-de-una-cuenta)
+++ TC Crear cuenta básica en consola
+**email**: amartingu72@gmail.com
+**nickname**: amartingu72
+**pwd**:a
+**publicidad**: si
+++ TC Crear cuenta en consola validando campos
+
 + [Eliminar cuenta](Eliminar-cuenta)
 + [Editar cuenta](Editar-cuenta)
 + [Login](Login-de-administrador)
