@@ -1,3 +1,5 @@
+**Descripción**
+Crea una cuenta con valores límite. Hace saltar las validaciones en cada campo.
 **Parámetros**  
 No procede.
 
@@ -7,14 +9,15 @@ No procede.
 3. Pulsar Empezamos >> Aparece formulario de alta.  
 4. Pulsamos Seguir >> Aparecen mensajes indicando que debe introducir un valor en email, nickname, contraseña. Además indica que debe demostrar que no es un robot y que no ha aceptado los términos y condiciones. La página no avanza.
 5. Introducimos:
-+ Email: _email_ pero quitando la @ y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
++ Email: miprueba.alnura.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 6. Introducimos:
-+ Email: _email_ pero quitando el . y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
-+ Email: _email_ pero quitando la @ y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
++ Email: miprueba@alnuraes y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 7. Introducimos:
-+ Email: 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890@io.e y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
++ Email: 1234567890123456789012345678901234567890123456789012345678@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 8. Introducimos:
-+ Email: 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890@io.e y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
++ Email: 123456789012345678901234567890123456789012345678901234567@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email no indicará nada ya que se es correcto.
+
+
 
 
 
