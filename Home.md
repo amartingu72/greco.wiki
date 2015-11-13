@@ -11,7 +11,7 @@
 ## Consola principal
 + [Crear una cuenta](Creación-de-una-cuenta)  
 [TC Crear cuenta básica en consola](TC-Crear-cuenta-básica-en-consola) (email, nickname, pwd, publicidad)  
-[TC Crear cuenta básica en consola validando campos](TC-Crear-cuenta-básica-en-consola-validando-campos) (email, nickname, pwd, publicidad)  
+[TC Crear cuenta básica en consola validando campos](TC-Crear-cuenta-básica-en-consola-validando-campos) ()  
 + [Login](Login-de-administrador)
 + [Eliminar cuenta](Eliminar-cuenta)
 + [Editar cuenta](Editar-cuenta)
