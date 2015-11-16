@@ -21,7 +21,7 @@
 [TC Usuario no registrado](Usuario-no-registrado)  
 [TC Usuario registrado con error de password](Usuario-registrado-con-error-de-password)  
 + [Eliminar cuenta](Eliminar-cuenta)  --NO IMPLEMENTADO--
-+ [Editar cuenta](Editar-cuenta)
++ [Editar cuenta](Editar-cuenta)  
 [TC Modificar cuenta con valores medios](TC Modificar-cuenta-con-valores-medios)  
 [TC Modificar cuenta con valores límite](TC Modificar-cuenta-con-valores-límite)  
 [TC Modificar cuenta con valores repetidos](TC Modificar cuenta con valores repetidos)  
