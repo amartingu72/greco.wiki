@@ -3,8 +3,8 @@ Comprobamos que la primera vez que se accede desde un explorador pide "Aceptaci�
 
 **Precondiciones**  
 
-Comprobamos en el explorador que no existe la cookie "consolaaviso" para el servidor que estamos utilizando.
-Necesita un usuario dado de alta.  
+Comprobamos en el explorador que no existe la cookie "consolaaviso" para el servidor que estamos utilizando.  
+Necesita un usuario dado de alta.  [TC Crear cuenta básica en consola](TC-Crear-cuenta-básica-en-consola)
 
 **Pasos**  
 1. Acceso a la consola >> Aparece mensaje de aviso de cookies.  
