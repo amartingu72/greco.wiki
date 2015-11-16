@@ -17,34 +17,14 @@ No procede.
 8. Intentamos modificar el texto del email introduciendo más caracteres al final. Comprobamos que el no se permite.
 9. Introducimos nickname: ab123456789012345678901234567890000 >> Solo nos deja introducir 16 caracteres.
 10. Pulsamos Seguir. >> Aparecen mensajes indicando que debe introducir una contraseña. Además indica que debe demostrar que no es un robot y que no ha aceptado los términos y condiciones. La página no avanza.
+11. Introducimos contraseña: 1234567890123456. >> El sistema no permite introducir más caracteres.
+12. Pulsamos Seguir. >> El sistema indica que la contraseña no coincide con la confirmación.
+13. Introducimos 123 en la confirmación y pulsamos Seguir >> El sistema indica que la contraseña no coincide con la confirmación.
+14. Introducimos contraseña: 1234567890123456 y pulsamos Seguir. >> No aparece error asociado a la confirmación de contraseña.
+15. Introducimos captcha erroneo >> No conseguimos pasar el captcha.
+16. Introducimos captcha correcto y pulsamos Seguir >> Nos aparece un error para que leamos términos y condiciones.
+17. Pulsamos en "términos y condiciones" >> No aparecen en un pestaña nueva.
+18. Marcamos que hemos leído los "términos y condiciones"  >> Aparece el mensaje de bienvenida, proponiendo una nueva comunidad.
+19. Pulsamos en el menú >> Solo aparecen las opciones "Nueva", "Mi cuenta", "Salir".
+20. Pulsamos en "Mi cuenta">> Aparece los datos correspondientes al usuario recién creado.
 
-
-
-
-
-Comprobamos de nuevo con email único y nickname único.
-
-
-
-
-
-
-
-
-
-
-
-
-
-+ Nickname: _nickname_
-+ Descripción de usuario: Usuario de pruebas.
-+ Contraseña: _pwd_
-+ Confirmación de contraseña: _pwd_
-+ Publicidad: si
-+ Confirmar que no soy un robot.
-+ Marcar que he leído los términos y condiciones.
-
-y pulsamos Seguir. >> Aparece el mensaje de bienvenida y propone la creación de una nueva comunidad.
-
-** Poscondiciones **
-Accedemos a la consola con el usuario indicado y accedemos a los datos de la cuenta. Los valores deben coincidir con los introducidos.
