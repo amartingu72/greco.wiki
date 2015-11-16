@@ -15,13 +15,17 @@
 [TC Crear cuenta comprobando usuario único y publicidad](TC-Crear-cuenta-comprobando-usuario-único-y-publicidad)   
 + [Login](Login-de-administrador)  
 [TC Aceptación de cookies](TC Aceptación-de-cookies)  
-[Acceso usuario sin comunidades administradas](Acceso-usuario-sin-comunidades-administradas)  
-[Acceso usuario con una comunidad administrada](Acceso-usuario-con-una-comunidad-administrada) --PENDING--   
-[Acceso usuario con 2 comunidades administradas](Acceso-usuario-con-2-comunidades-administradas) --PENDING--   
-[Usuario no registrado](Usuario-no-registrado)  
-[Usuario registrado con error de password](Usuario-registrado-con-error-de-password)  
-+ [Eliminar cuenta](Eliminar-cuenta)
+[TC Acceso usuario sin comunidades administradas](Acceso-usuario-sin-comunidades-administradas)  
+[TC Acceso usuario con una comunidad administrada](Acceso-usuario-con-una-comunidad-administrada) --PENDING--   
+[TC Acceso usuario con 2 comunidades administradas](Acceso-usuario-con-2-comunidades-administradas) --PENDING--   
+[TC Usuario no registrado](Usuario-no-registrado)  
+[TC Usuario registrado con error de password](Usuario-registrado-con-error-de-password)  
++ [Eliminar cuenta](Eliminar-cuenta)  --NO IMPLEMENTADO--
 + [Editar cuenta](Editar-cuenta)
+[TC Modificar cuenta con valores medios](TC Modificar-cuenta-con-valores-medios)  
+[TC Modificar cuenta con valores límite](TC Modificar-cuenta-con-valores-límite)  
+[TC Modificar cuenta con valores repetidos](TC Modificar cuenta con valores repetidos)  
+[TC Modificar cuenta sin guardar valores](TC Modificar cuenta sin guardar valores)  
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
 + [Editar comunidad](Editar-comunidad)
