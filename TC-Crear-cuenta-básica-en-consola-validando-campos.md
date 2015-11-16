@@ -12,12 +12,12 @@ No procede.
 + Email: miprueba.alnura.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 6. Introducimos:
 + Email: miprueba@alnuraes y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
-7. Introducimos:
-+ Email: 1234567890123456789012345678901234567890123456789012345678@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email indicará que no es correcto.
 8. Introducimos:
 + Email: 123456789012345678901234567890123456789012345678901234567@ios.es y pulsamos Seguir. >> Mismos mensajes que en paso 4 pero, en el email no indicará nada ya que se es correcto.
+8. Intentamos modificar el texto del email introduciendo más caracteres al final. Comprobamos que el no se permite.
 9. Introducimos nickname: ab123456789012345678901234567890000 >> Solo nos deja introducir 16 caracteres.
 10. Pulsamos Seguir. >> Aparecen mensajes indicando que debe introducir una contraseña. Además indica que debe demostrar que no es un robot y que no ha aceptado los términos y condiciones. La página no avanza.
+
 
 
 
