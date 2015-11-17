@@ -29,7 +29,9 @@
 [TC Recuperar contraseña usuario no registrado](TC-Recuperar-contraseña-usuario-no-registrado)  
 [TC Recuperar contraseña usuario registrado](TC-Recuperar-contraseña-usuario-registrado)  
 + [Crear una comunidad](Crear-una-comunidad)  
-[TC Crear comunidad básica](TC-Crear-comunidad-básica)(nombre, activa?, tipo, zipcode, pais)  
+[TC Crear comunidad básica. Administrador sin comunidades](TC-Crear-comunidad-básica-(sin-comunidades))(nombre, activa?, tipo, zipcode, pais)  
+[TC Crear comunidad básica. Administrador con comunidad](TC-Crear-comunidad-básica-(con-comunidad))(nombre, activa?, tipo, zipcode, pais)  
+
 [TC Comprobar límite al crear comunidad](TC-Comprobar-límite-al-crear-comunidad)  
 [TC Crear comunidad con valores límite](TC-Crear-comunidad-con-valores-límite)  
 [TC Validar valor único al crear comunidad](TC-Validar-valor-único-al-crear-comunidad)  
