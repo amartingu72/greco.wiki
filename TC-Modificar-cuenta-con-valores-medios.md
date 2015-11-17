@@ -15,8 +15,8 @@ Modifica los valores de una cuenta con otros valores medios.
     + Contraseña: _una distinta_  
     + Confirmación: _la misma que la contraseña_  
     + Publicidad: _opción contraria a la señalada__  
-Selecciono "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cuenta.  
-4. Selecciono "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
+Seleccionar "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cuenta.  
+4. Seleccionar "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
 5. Modificamos los siguientes:
     + Alias: _uno que no exista previamente_  
     + eMail: _uno que no exista previamente_
@@ -25,9 +25,10 @@ Selecciono "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cu
     + Publicidad: _opción contraria a la señalada__  
 6. Pulsamos Guardar >> Aparece la confirmación de cuenta actualizada.
 Selecciono "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cuenta.  
-7. Selecciono "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
+7. Seleccionar "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
+8. Seleccionar "Salir" en el menú. >> Aparece la página de login.
+9. Introducir email y pwd pero, en esta ocasión los nuevos valores asignados en el paso 5. >> Accedemos a la aplicación.
 
 
->> Pulso en e
 
 
