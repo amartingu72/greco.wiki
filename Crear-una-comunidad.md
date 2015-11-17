@@ -13,9 +13,8 @@ Introduce los siguientes valores:
 3. Tipo de suscripción: indica si la suscripción es inmediata o requiere la aprobación de un administrador de la comunidad. Por defecto, la suscripción es inmediata.
 4. Código postal. Obligatorio. 5 caracteres numéricos.
 5. País. Obligatorio. El usuario seleccionará el correspondiente de una lista. Valor por defecto: según ubicación equipo desde el que se lanza el explorador.
-6. Tipo de suscripción: indica si la suscripción es inmediata o requiere la aprobación de un administrador de la comunidad.
-7. Notas. Opcional. Límite: 256 caracteres alfanuméricos.
-8. El sistema comprueba que la combinación nombre+código+país postal es única y crea la comunidad.
+6. Notas. Opcional. Límite: 256 caracteres alfanuméricos.
+7. El sistema comprueba que la combinación nombre+código+país postal es única y crea la comunidad.
 
 **Flujo alternativo 01** Comunidad ya existe
 
