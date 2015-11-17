@@ -25,7 +25,6 @@
 [TC Modificar cuenta con valores medios](TC Modificar-cuenta-con-valores-medios)  
 [TC Modificar cuenta con valores límite](TC Modificar-cuenta-con-valores-límite)  
 [TC Modificar cuenta con valores repetidos](TC Modificar cuenta con valores repetidos)  
-[TC Modificar cuenta sin guardar valores](TC Modificar cuenta sin guardar valores)  
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))
 + [Crear una comunidad](Crear-una-comunidad)
 + [Editar comunidad](Editar-comunidad)
