@@ -1,0 +1,33 @@
+**Descripción**  
+Modifica los valores de una cuenta con otros valores medios.
+
+**Precondiciones**  
+
+[TC Crear cuenta básica en consola](TC-Crear-cuenta-básica-en-consola) (email, nickname, pwd, publicidad)  
+
+**Pasos**  
+
+1. Accedemos al login de la consola e introducimos email y contraseña (ver precondiciones) >> Accede al sistema.  
+2. Seleccionamos "Mi cuenta" en el menú >> Se muestra la página de edición de cuenta con los datos creados.
+3. Modificamos los siguientes:
++ Alias: _uno que no exista previamente_  
++ eMail: _uno que no exista previamente_
++ Contraseña: _una distinta_  
++ Confirmación: _la misma que la contraseña_  
++ Publicidad: _opción contraria a la señalada__  
+Selecciono "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cuenta.  
+4. Selecciono "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
+5. Modificamos los siguientes:
++ Alias: _uno que no exista previamente_  
++ eMail: _uno que no exista previamente_
++ Contraseña: _una distinta_  
++ Confirmación: _la misma que la contraseña_  
++ Publicidad: _opción contraria a la señalada__  
+6. Pulsamos Guardar >> Aparece la confirmación de cuenta actualizada.
+Selecciono "Nueva cuenta" en el menú. >> Aparece la opción para crear nueva cuenta.  
+7. Selecciono "Mi cuenta" en el menú. >> Aparece la opción de edición con los valores originales (los creados en las precondiciones).
+
+
+>> Pulso en e
+
+
