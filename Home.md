@@ -26,7 +26,6 @@
 [TC Modificar cuenta con valores límite](TC Modificar-cuenta-con-valores-límite)  
 [TC Modificar cuenta con valores repetidos](TC Modificar cuenta con valores repetidos)  
 + [Recuperar contraseña](Recuperar-contraseña-(página-de-admon))  
-[TC Recuperar contraseña validación formato mail](TC-Recuperar-contraseña-validación-formato-mail)  
 [TC Recuperar contraseña usuario no registrado](TC-Recuperar-contraseña-usuario-no-registrado)  
 [TC Recuperar contraseña usuario registrado](TC-Recuperar-contraseña-usuario-registrado)  
 + [Crear una comunidad](Crear-una-comunidad)
