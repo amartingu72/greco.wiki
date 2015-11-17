@@ -7,7 +7,6 @@ Un usuario accede bien la consola bien a su página de comunidad y selecciona ed
 El usuario podrá modificar los siguientes datos:
 + email. Debe tener un formato [car]*@[car]*.[car]* y ser único como administrador ya que será el identificador de usuario para hacer login. Límite: 64 caracteres alfanuméricos. Obligatorio. Único
 + Nickname. Límite 32 caracteres alfanuméricos. Obligatorio. Único.
-+ Descripción del usuario. Límite:256 cararacteres alfanuméricos.
 + Contraseña. Límite: 16 caracteres alfanuméricos.
 + Confirmar contraseña. Límite: 16 caracteres alfanuméricos. Nota: solo en caso de modificar contraseña.
 
