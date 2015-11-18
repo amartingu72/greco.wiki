@@ -22,5 +22,5 @@ Se indicará que la comunidad ya existe dentro del código postal y país indica
 
 Poscondiciones
 
-Tras pulsar el botón "Seguir", la comunidad queda creada y lista para añadir recursos.
+Tras pulsar el botón "Seguir", la comunidad queda creada y lista para añadir recursos. Al acceder a "Mi cuenta", podré ver que aparece la nueva comunidad en la que aparezco como administrador.
 
