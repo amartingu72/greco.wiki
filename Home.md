@@ -34,8 +34,7 @@
 [TC Comprobar límite al crear comunidad](TC-Comprobar-límite-al-crear-comunidad)  
 [TC Crear comunidad con valores límite](TC-Crear-comunidad-con-valores-límite)  
 [TC Validar valor único al crear comunidad](TC-Validar-valor-único-al-crear-comunidad)    
-[TC Comprobar comunidad con suscripciones validadas](TC-Comprobar-comunidad-con-suscripciones-validadas)
-+ [Editar comunidad](Editar-comunidad)
++ [Editar comunidad](Editar-comunidad)  
 [TC Comprobar comunidad no disponible](TC-Comprobar-comunidad-no-disponible)
 + [Crear recurso](Crear-recurso)
 + [Editar recurso](Editar-recurso)
@@ -50,7 +49,8 @@
 
 
 ## Sitio de comunidad
-+ [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)
++ [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)  
+[TC Comprobar comunidad con suscripciones validadas](TC-Comprobar-comunidad-con-suscripciones-validadas)  
 + [Baja](Baja-de-miembro)
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
