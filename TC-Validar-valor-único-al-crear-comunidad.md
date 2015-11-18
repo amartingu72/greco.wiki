@@ -20,9 +20,3 @@ País: ESPAÑA
 7. Cambiamos el código postal >> La comunidad se crea con éxito.
 
 
-
-
-
-
-
-Comprobar blancos antes o despues
