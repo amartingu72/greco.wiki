@@ -35,7 +35,11 @@
 [TC Crear comunidad con valores límite](TC-Crear-comunidad-con-valores-límite)  
 [TC Validar valor único al crear comunidad](TC-Validar-valor-único-al-crear-comunidad)    
 + [Editar comunidad](Editar-comunidad)  
-[TC Comprobar comunidad no disponible](TC-Comprobar-comunidad-no-disponible)
+[TC Editar comunidad con valores medios](TC Editar comunidad con valores medios)  
+[TC Comprobar límite al editar comunidad](TC Comprobar límite al editar comunidad)  
+[TC Editar comunidad con valores límite](TC Editar comunidad con valores límite)  
+[TC Validar valor único al editar comunidad](TC Validar valor único al editar comunidad)  
+
 + [Crear recurso](Crear-recurso)
 + [Editar recurso](Editar-recurso)
 + [Eliminar recurso](Eliminar-recurso)
