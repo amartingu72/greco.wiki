@@ -1,4 +1,4 @@
-Crea una comunidad con valores medios.  
+Crea una comunidad con valores medios.  El usuario que la crea no posee otras comunidades.
 
 **Parámetros**  
 nombre: Nombre de la comunidad.  
@@ -30,11 +30,17 @@ Lista vacía de recursos asociados.
 * Recuperación de contraseña.  
 * Opción de suscripción.
 * Formulario para contactar al administrador.
-* Enlace al Aviso legal (footer).  
+* Enlace al Aviso legal (footer).  Comprobar que se abre en una nueva pestaña.
 
 También que se muestra lo siguiente:
 * Nombre de la comunidad y código postal.
 * Indicador de que la comunidad aún no tiene recursos configurados.
+
+6. Volver a la pestaña de la consola. >> Comprobamos que nos aparecen la opciones "Mi comunidad", "Reservas", "Miembros", "Nueva", "Mi cuenta", "Salir".
+
+
+y seleccionar salir. >> Se muestra la página de login de la consola.
+7. 
 
 
 
