@@ -20,6 +20,12 @@ Introduce los siguientes valores:
 
 Se indicará que la comunidad ya existe dentro del código postal y país indicado, solicitando al usuario que revise dichos campos.
 
+**Flujo alternativo 02** Código postal canarios
+No deben aceptarse códigos postales pertenecientes a Canarias:
+38xxx SC Tenerife
+35xxx Las Palmas
+
+
 Poscondiciones
 
 Tras pulsar el botón "Seguir", la comunidad queda creada y lista para añadir recursos. Al acceder a "Mi cuenta", podré ver que aparece la nueva comunidad en la que aparezco como administrador.
