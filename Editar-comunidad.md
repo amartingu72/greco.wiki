@@ -18,6 +18,14 @@ El administrador podrá modificar los siguientes valores:
 
 Se indicará que la comunidad ya existe dentro del código postal y país indicado, solicitando al usuario que revise dichos campos.
 
+
+**Flujo alternativo 02** Código postal canario.  
+No deben aceptarse códigos postales pertenecientes a Canarias:
+
+38xxx SC Tenerife
+35xxx Las Palmas
+
+
 Poscondiciones
 
 Además de modificar los campos señalados, si se hubiera creado, modificado o eliminado algún recurso, esos cambios solo tendrían efecto al pulsar el botón "guardar".
