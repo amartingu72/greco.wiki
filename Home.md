@@ -16,8 +16,8 @@
 + [Login](Login-de-administrador)  
 [TC Aceptación de cookies](TC Aceptación-de-cookies)  
 [TC Acceso usuario sin comunidades administradas](Acceso-usuario-sin-comunidades-administradas)  
-[TC Acceso usuario con una comunidad administrada](Acceso-usuario-con-una-comunidad-administrada) --PENDING--   
-[TC Acceso usuario con 2 comunidades administradas](Acceso-usuario-con-2-comunidades-administradas) --PENDING--   
+[TC Acceso usuario con una comunidad administrada](Acceso-usuario-con-una-comunidad-administrada)  
+[TC Acceso usuario con 2 comunidades administradas](Acceso-usuario-con-2-comunidades-administradas)  
 [TC Usuario no registrado](Usuario-no-registrado)  
 [TC Usuario registrado con error de password](Usuario-registrado-con-error-de-password)  
 + [Eliminar cuenta](Eliminar-cuenta)  --NO IMPLEMENTADO--
