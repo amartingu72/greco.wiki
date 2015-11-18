@@ -37,10 +37,9 @@ También que se muestra lo siguiente:
 * Indicador de que la comunidad aún no tiene recursos configurados.
 
 6. Volver a la pestaña de la consola. >> Comprobamos que nos aparecen la opciones "Mi comunidad", "Reservas", "Miembros", "Nueva", "Mi cuenta", "Salir".
+7. Pulsamos en "Mi cuenta" >> Comprobamos que la comunidad creada aparece en la lista de "Mis comunidades". 
+8. Seleccionamos la opción "Salir" del menú. >> Se muestra la página de login de la consola.  
 
-
-y seleccionar salir. >> Se muestra la página de login de la consola.
-7. 
 
 
 
