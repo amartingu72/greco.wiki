@@ -6,8 +6,13 @@ Crea una comunidad con valores medios.  El usuario que la crea no posee otras co
 **Pasos**  
 1. Accedemos a la consola con la cuenta creada en precondiciones. >> Accedemos la aplicación.  
 2. Pulsamos el botón "Crear nueva comunidad". >> Aparece el formulario de nueva comunidad.  
-3. Introducimos:  
-    Nombre: _nombre_  
+3. Introducimos Nombre=12345678901234567890123456789012 >> Comprobamos que no es posible introducir más caracteres.  
+4. Introducimos Código postal=12345 >> Comprobamos que no es posible introducir más caracteres.
+
+
+
+
+
     Código postal: _zipcode_  
     País: "España"  
     Notas: "Notas de la comunidad de pruebas."  
