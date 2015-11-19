@@ -44,6 +44,8 @@
 [TC Validar valor único al crear recurso](TC Validar valor único al crear recurso)  
 + [Editar recurso](Editar-recurso)  
 [TC Editar recurso con valores medios](TC Editar recurso con valores medios)   
+[TC Editar recurso nuevo y pre-guardado con valores medios](TC Editar recurso nuevo y pre-guardado con valores medios)   
+[TC Editar recurso editado y pre-guardado con valores medios](TC Editar recurso editado y pre-guardado con valores medios)  
 [TC Editar recurso con valores límite](TC Editar recurso con valores límite)  
 [TC Validar valor único al editar recurso](TC Validar valor único al editar recurso)  
 + [Eliminar recurso](Eliminar-recurso)
