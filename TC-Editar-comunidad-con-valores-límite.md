@@ -12,7 +12,7 @@ Edita una comunidad sustituyendo por valores límite.
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. In finibus, nibh vitae convallis sodales, dolor nunc elementum ante, eget feugiat nunc magna et justo. Duis posuere lectus efficitur tincidunt tincidunt. Praesent egestas, arcu quis aliquet volutpat.  
 
 Comprobamos que no es posible introducir más caracteres.   
-6. Pulsamos "Seguir" >> El sistema muestra un mensaje de comunidad modificada.  
+6. Pulsamos "Guardar" >> El sistema muestra un mensaje de comunidad modificada.  
 9. Seleccionamos el menú la comunidad y la editamos. >> Comprobamos que los valores mostrador coinciden con los introducidos.  
 
 
