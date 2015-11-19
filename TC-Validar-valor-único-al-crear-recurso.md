@@ -10,6 +10,8 @@ Valida que los recursos que se crean en una comunidad tengan identificador únic
 2. Pulsamos en nuevo recurso. >> Aparece la página de nuevo recurso.  
 3. Introducimos mismo nombre y tipo del recurso creado en las precondiciones y pulsamos Guardar. >> El sistema da un mensaje de recurso duplicado y no termina.  
 4. Introducimos un blanco delante y otro detrás del nombre y pulsamos Guardar. >> El sistema da un mensaje de recurso duplicado y no termina.  
+5. Suprimimos los blancos introducidos en el paso anterior y cambiamos el tipo de recursos. Pulsamos Hecho. > Vuelve a la página de edición de comunidad y el nuevo recurso aparece en la lista de recursos con la marca de nuevo. 
+
 
 
 
