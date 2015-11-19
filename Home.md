@@ -45,7 +45,7 @@
 [TC Deshacer cambios con recurso creados](TC Deshacer cambios con recurso creados)  
 + [Editar recurso](Editar-recurso)
 + [Eliminar recurso](Eliminar-recurso)
-+ [Eliminar comunidad](Eliminar-comunidad)
++ [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones](Listar-suscripciones)
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
