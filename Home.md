@@ -39,7 +39,7 @@
 [TC Editar comunidad con valores límite](TC Editar comunidad con valores límite)  
 [TC Validar valor único al editar comunidad](TC Validar valor único al editar comunidad)  
 + [Crear recurso](Crear-recurso)  
-[TC Crear recurso con valores medios](TC Crear recurso con valores medios(nombre, tipo, descripción, días_disponible, disp_desde, disp_hasta, min, max, antelación)
+[TC Crear recurso con valores medios](TC Crear recurso con valores medios) (nombre, tipo, descripción, días_disponible, disp_desde, disp_hasta, min, max, antelación)  
 [TC Crear recurso con valores límite](TC Crear recurso con valores límite)  
 [TC Validar valor único al crear recurso](TC Validar valor único al crear recurso)  
 + [Editar recurso](Editar-recurso)
