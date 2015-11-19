@@ -48,7 +48,9 @@
 [TC Editar recurso editado y pre-guardado con valores medios](TC Editar recurso editado y pre-guardado con valores medios)  
 [TC Editar recurso con valores límite](TC Editar recurso con valores límite)  
 [TC Validar valor único al editar recurso](TC Validar valor único al editar recurso)  
-+ [Eliminar recurso](Eliminar-recurso)
++ [Eliminar recurso](Eliminar-recurso)  
+[TC Eliminar recurso con reservas asociadas confirmadas o no](TC Eliminar recurso con reservas asociadas confirmadas o no)  
+[TC Eliminar recurso sin reservas asociadas](TC Eliminar recurso sin reservas asociadas) 
 + [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones](Listar-suscripciones)
