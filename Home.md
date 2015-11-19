@@ -42,10 +42,10 @@
 [TC Crear recurso con valores medios](TC Crear recurso con valores medios) (nombre, tipo, descripción, días_disponible, disp_desde, disp_hasta, min, max, antelación)  
 [TC Crear recurso con valores límite](TC Crear recurso con valores límite)  
 [TC Validar valor único al crear recurso](TC Validar valor único al crear recurso)  
-+ [Editar recurso](Editar-recurso)
++ [Editar recurso](Editar-recurso)  
 [TC Editar recurso con valores medios](TC Editar recurso con valores medios)   
 [TC Editar recurso con valores límite](TC Editar recurso con valores límite)  
-[TC Validar valor único al editar recurso](TC Validar valor único al editar recurso) 
+[TC Validar valor único al editar recurso](TC Validar valor único al editar recurso)  
 + [Eliminar recurso](Eliminar-recurso)
 + [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
