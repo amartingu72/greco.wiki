@@ -10,7 +10,7 @@ Nota: mismo comportamiento si está o no consolidado el recurso en base de datos
 
 **Flujo alternativo** Recurso con reservas asociadas
 
-1. El sistema informa al usuario de que el recurso no puede ser eliminado debido a la existencia de reservas y sugiere que inhabilite el recurso. (Ver casos de uso relacionados con gestión de excepciones).
+1. El sistema informa al usuario de que el recurso no puede ser eliminado debido a la existencia de reservas y sugiere que inhabilite el recurso. Inhabilitar implica quitar todos los días de la semana disponibles.
 
 **Poscondiciones**
 NA
