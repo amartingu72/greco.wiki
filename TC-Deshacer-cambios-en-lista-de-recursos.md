@@ -16,7 +16,7 @@ Crear dos recursos en una misma comunidad.
 6. Pulsamos No >> Lista de recursos sin cambios.
 7. En la lista de recursos aparecerá uno de ellos "a eliminar", otro creado y otro "modificado". Pulsamos "deshacer". >> Aparece un mensaje de confirmación. 
 8. Pulsamos No >> Lista de recursos sin cambios.
-9. Pulsamos "deshacer".
+9. Pulsamos "deshacer". >> Desaparecen todos los cambios realizados volviendo al situación inicial.
 
 
 
