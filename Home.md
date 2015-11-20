@@ -68,11 +68,13 @@
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
 + [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))
+[TC Seleccionar reserva candidata básico](TC Seleccionar reserva candidata básico)
 + [Eliminar reserva candidata (cesta)](Eliminar-reserva-candidata)
 + [Consultar cesta](Consultar-cesta)
 + [Consultar reservas](Consultar-reservas)
 + [Cancelar reserva](Cancelar-reserva)
 + [Confirmar reservas de la cesta](Confirmar-reservas-de-la-cesta)
+[TC Confirmar reservas básico](TC Confirmar reservas básico)
 + [Histórico de mis reservas](Historico-de-mis-reservas)
 + [Mensaje a administradores](Mensaje-a-administradores)
 
