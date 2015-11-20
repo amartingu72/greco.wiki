@@ -55,6 +55,9 @@
 + [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)  
 [TC Deshacer cambios en lista de recursos](TC Deshacer cambios en lista de recursos)  
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
++ [Listar suscripciones pendientes](Listar suscripciones pendientes)  
++ [Aprobar suscripción pendiente](Aprobar suscripción pendiente)  
++ [Rechazar suscripción pendiente](Rechazar suscripción pendiente)  
 + [Listar suscripciones](Listar-suscripciones)
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
