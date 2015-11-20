@@ -52,7 +52,8 @@
 [TC Eliminar recurso con reservas asociadas confirmadas o no](TC Eliminar recurso con reservas asociadas confirmadas o no)  
 [TC Eliminar recurso sin reservas asociadas](TC Eliminar recurso sin reservas asociadas)  
 [TC Eliminar recurso pre-creado](TC Eliminar recurso pre-creado)  
-+ [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)
++ [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)  
+[TC Deshacer cambios en lista de recursos](TC Deshacer cambios en lista de recursos)  
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones](Listar-suscripciones)
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
