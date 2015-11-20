@@ -50,8 +50,8 @@
 [TC Validar valor único al editar recurso](TC Validar valor único al editar recurso)  
 + [Eliminar recurso](Eliminar-recurso)  
 [TC Eliminar recurso con reservas asociadas confirmadas o no](TC Eliminar recurso con reservas asociadas confirmadas o no)  
-[TC Eliminar recurso sin reservas asociadas](TC Eliminar recurso sin reservas asociadas) 
-[TC Eliminar recurso pre-creado](TC Eliminar recurso pre-creado) 
+[TC Eliminar recurso sin reservas asociadas](TC Eliminar recurso sin reservas asociadas)  
+[TC Eliminar recurso pre-creado](TC Eliminar recurso pre-creado)  
 + [Deshacer cambios en la lista de recursos](Deshacer cambios en la lista de recursos)
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones](Listar-suscripciones)
