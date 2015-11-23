@@ -3,7 +3,7 @@ Existe una comunidad disponible con, al menos, un recurso configurado, disponibl
 
 **Pasos**  
 1. Un usuario no registrado en el sistema accede al site de comunidad y pulsa Empezamos. >> Aparece la página de suscripción en el paso 1.   
-2. Pulsamos "Empezamos". >> Aparece la página de suscripción en el paso 1.  
+2. Pulsamos "Suscríbete". >> Aparece la página de suscripción en el paso 1.  
 3. Introducimos email 123456789012345678901234567890123456789012345678901234@alnura.es.>> Comprobamos que el sistema no permite introducir más caracteres.
 4. Pulsamos Siguiente >> El sistema avanza al paso 2.  
 5. Introducimos un alias=1234567890123456. >> Comprobamos que el usuario.
