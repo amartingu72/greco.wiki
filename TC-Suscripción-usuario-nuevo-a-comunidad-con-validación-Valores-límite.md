@@ -6,16 +6,13 @@ Existe una comunidad disponible con, al menos, un recurso configurado, disponibl
 2. Pulsamos "Empezamos". >> Aparece la página de suscripción en el paso 1.  
 3. Introducimos email 123456789012345678901234567890123456789012345678901234@alnura.es.>> Comprobamos que el sistema no permite introducir más caracteres.
 4. Pulsamos Siguiente >> El sistema avanza al paso 2.  
-9. Introducimos un alias=1234567890123456. >> Comprobamos que el usuario
+5. Introducimos un alias=1234567890123456. >> Comprobamos que el usuario.
+6. Introducimos contraseña=01234567890123456. >> Comprobamos que no es posible introducir más caracteres.
+7. Introducimos confirmación igual a contraseña.
+8. Confirmamos captcha, 
 
 
-
-
-
- 
-10. Añadimos al alias un blanco por delante y otro por detrás. y pulsamos Siguiente. >> El sistema indica que ese alias ya existe.  
-11. Introducimos alias único, contraseña="a" y pulsamos Seguir >> El sistema indica que contraseña y confirmación no coinciden.   
-12. Introducimos confirmación y contraseña iguales y pulsamos Seguir. >> El sistema solicita confirmar que no somos un robot y que confirmemos lectura de condiciones.  
+ iguales y pulsamos Seguir. >> El sistema solicita confirmar que no somos un robot y que confirmemos lectura de condiciones.  
 14. Marcamos que deseamos recibir publicidad. Confirmamos que no somos un robot. >> Aparece un mensaje confirmando que no somos un robot.  
 15. Pulsamos en términos y condiciones. >> Aparecen en una pestaña separada.  
 16. Pulsamos seguir. >> El sistema no solicita que aceptemos los términos y condiciones.  
