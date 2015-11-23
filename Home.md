@@ -56,7 +56,7 @@
 [TC Deshacer cambios en lista de recursos](TC Deshacer cambios en lista de recursos)  
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones pendientes](Listar suscripciones pendientes)  
-_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
+[TC Listar suscripciones pendientes](TC Listar suscripciones pendientes)  
 + [Aprobar suscripción pendiente](Aprobar suscripción pendiente)  
 _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Rechazar suscripción pendiente](Rechazar suscripción pendiente)  
