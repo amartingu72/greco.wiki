@@ -57,10 +57,10 @@
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones pendientes](Listar suscripciones pendientes)  
 [TC Listar suscripciones pendientes](TC Listar suscripciones pendientes)  
-+ [Aprobar suscripción pendiente](Aprobar suscripción pendiente)  
-_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Rechazar suscripción pendiente](Rechazar suscripción pendiente)  
-_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
+[TC rechazar suscripción](TC rechazar suscripción)  
++ [Aprobar suscripción pendiente](Aprobar suscripción pendiente)  
+[TC aprobar suscripción](TC aprobar suscripción)  
 + [Listar suscripciones](Listar-suscripciones)
 _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
