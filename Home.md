@@ -72,8 +72,9 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)  
-
-[TC Comprobar comunidad con suscripciones validadas](TC-Comprobar-comunidad-con-suscripciones-validadas)  
+[TC Suscripción usuario nuevo a comunidad con validación](TC Suscripción usuario nuevo a comunidad con validación)  
+[TC Suscripción usuario existente a comunidad con validación](TC Suscripción usuario existente a comunidad con validación)  
+[TC Suscripción usuario existente a comunidad sin validación](TC Suscripción usuario existente a comunidad sin validación)  
 + [Baja](Baja-de-miembro)
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
