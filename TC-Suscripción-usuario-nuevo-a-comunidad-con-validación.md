@@ -25,6 +25,7 @@ Existe una comunidad disponible con, al menos, un recurso configurado, disponibl
 22. Pulsamos siguiente, validamos captcha, pulsamos siguiente, introducimos "Petición de suscripción 992." y pulsamos Fin. >>  Aparece un mensaje indicando que la solicitud ha sido enviada.  
 23. Pulsamos finalizar. >> Volvemos a página de login de la comunidad.  
 24. Accedemos a la consola con el usuario administrador de la comunidad y seleccionamos la opción de miembros.>> Comprobamos que aparece una ficha de suscripción pendiente de aprobación.
+25. Accedemos a la consola con el usuario que realiza la suscripción y accedemos a mi cuenta. >> Comprobamos que aparece la suscripción realizada pero en estado "En espera".
 
 
 
