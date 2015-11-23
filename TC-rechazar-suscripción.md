@@ -11,6 +11,7 @@ Creamos una comunidad disponible, con un recurso disponible, al menos, un día d
 4. Pulsamos de nuevo Rechazar y ponemos el siguiente motivo:
 
 >Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus consequat a urna vitae dictum. Donec vehicula velit eget enim malesuada, non lobortis urna aliquam. Aenean id fermentum nibh. Nunc consequat quis ante non lacinia. Nam purus mi turpis duis  
+  
 5. Pulsamos enviar. >> Se muestra un mensaje de suscripción descartada y se envía un correo al suscriptor descartado con el siguientes contenido:   
 Motivo de rechazo.  
 Texto original de suscripción.  
