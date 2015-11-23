@@ -9,7 +9,13 @@ Existe una comunidad disponible con, al menos, un recurso configurado, disponibl
 5. Introducimos un alias=1234567890123456. >> Comprobamos que el usuario.
 6. Introducimos contraseña=01234567890123456. >> Comprobamos que no es posible introducir más caracteres.
 7. Introducimos confirmación igual a contraseña.
-8. Confirmamos captcha, 
+8. Confirmamos captcha, aceptamos términos y condiciones y pulsamos Siguiente. >> Avanzamos al paso 3.
+9. Introducimos:  
+>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin et dui quis justo viverra malesuada. Sed ornare lorem at sem venenatis, id pharetra augue vestibulum. Morbi dignissim auctor elementum. Pellentesque semper massa sed turpis sagittis massa nunc.
+
+>> Comprobamos que no es posible introducir más caracteres.
+11. Pulsamos finalizar. >> Aparece una ventana informando que la suscripción ha sido enviada.
+
 
 
  iguales y pulsamos Seguir. >> El sistema solicita confirmar que no somos un robot y que confirmemos lectura de condiciones.  
