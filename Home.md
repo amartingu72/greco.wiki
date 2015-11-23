@@ -73,6 +73,7 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)  
 [TC Suscripción usuario nuevo a comunidad con validación](TC Suscripción usuario nuevo a comunidad con validación)  
+[TC Suscripción usuario nuevo a comunidad con validación-Valores límite](TC Suscripción usuario nuevo a comunidad con validación-Valores límite)  
 [TC Suscripción usuario existente a comunidad con validación](TC Suscripción usuario existente a comunidad con validación)  
 [TC Suscripción usuario existente a comunidad sin validación](TC Suscripción usuario existente a comunidad sin validación)  
 + [Baja](Baja-de-miembro)
