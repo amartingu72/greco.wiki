@@ -56,10 +56,13 @@
 [TC Deshacer cambios en lista de recursos](TC Deshacer cambios en lista de recursos)  
 + [Eliminar comunidad](Eliminar-comunidad)   -- NO IMPLEMENTADO. ES MANUAL. --
 + [Listar suscripciones pendientes](Listar suscripciones pendientes)  
-[TC Actualizar suscripciones](TC Actualizar suscripciones)
+_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Aprobar suscripción pendiente](Aprobar suscripción pendiente)  
+_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Rechazar suscripción pendiente](Rechazar suscripción pendiente)  
+_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Listar suscripciones](Listar-suscripciones)
+_Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
@@ -69,6 +72,7 @@
 
 ## Sitio de comunidad
 + [Suscribirse a una comunidad](Suscribirse-a-una-comunidad)  
+
 [TC Comprobar comunidad con suscripciones validadas](TC-Comprobar-comunidad-con-suscripciones-validadas)  
 + [Baja](Baja-de-miembro)
 + [Login](Login-de-miembro)
