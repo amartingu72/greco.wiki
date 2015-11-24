@@ -64,6 +64,8 @@
 + [Listar suscripciones](Listar-suscripciones)
 _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)
+[Cambiar a pendiente suscripciones aprobadas](Cambiar a pendiente suscripciones aprobadas)
+[Cambiar a aprobadas suscripciones pendientes desde la consulta](Cambiar a aprobadas suscripciones pendientes desde la consulta)
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)
 + [Expulsar miembro](Expulsar-miembro)
 + [Consultar reservas](Consultar-reservas-admin)
