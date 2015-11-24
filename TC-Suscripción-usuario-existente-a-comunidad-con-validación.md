@@ -1,7 +1,7 @@
-Precondiciones
-Existe una comunidad disponible con, al menos, un recurso configurado, disponible, al menos, un día de la semana. La comunidad debe estar configurada de manera que el tipo de suscripción sea "con aprobación de un administrador".
+**Precondiciones**  
+Existe una comunidad disponible con, al menos, un recurso configurado, disponible, al menos, un día de la semana. La comunidad debe estar configurada de manera que el tipo de suscripción sea "con aprobación de un administrador".  
 
-Pasos
+**Pasos**  
 1. Un usuario no registrado en el sistema accede al site de comunidad y pulsa Empezamos. >> Aparece la página de suscripción en el paso 1. Comprobar que no es posible saltar pasos pulsando en las pestañas.  
 2. Introducimos email de un usuario existente en el sistema pero sin relación la comunidad y pulsamos siguiente. >> El sistema detecta que el usuario ya existe y le sugiere volver al login.  
 3. Pulsamo volver e introducimos login y contraseña. >> El sistema detecta que es un usuario reconocido y da la opción de introducir datos de suscripción.  
