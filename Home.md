@@ -64,9 +64,11 @@
 + [Listar suscripciones](Listar-suscripciones)
 _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_  
 + [Cambiar estado de suscriptor  (pendiente/aprobado)](Cambiar-estado-suscriptor)  
-[Cambiar a aprobadas suscripciones pendientes desde la consulta](Cambiar a aprobadas suscripciones pendientes desde la consulta)  
-[Cambiar a pendiente suscripciones aprobadas](Cambiar a pendiente suscripciones aprobadas)  
+[TC Cambiar a aprobadas suscripciones pendientes desde la consulta](Cambiar a aprobadas suscripciones pendientes desde la consulta)  
+[TC Cambiar a pendiente suscripciones aprobadas](Cambiar a pendiente suscripciones aprobadas)  
 + [Cambiar rol de suscriptor](Cambiar-rol-de-suscriptor)  
+[TC Promocionar a administrador a un miembro de una comunidad](TC Promocionar a administrador a un miembro de una comunidad)
+[TC Quitar privilegios de administrador a un miembro de una comunidad](TC Quitar privilegios de administrador a un miembro de una comunidad)
 + [Expulsar miembro](Expulsar-miembro)  
 + [Consultar reservas](Consultar-reservas-admin)  
 + [Cancelar reserva](Cancelar-reserva-admin)  
