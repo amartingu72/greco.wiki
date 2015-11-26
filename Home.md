@@ -70,6 +70,8 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Promocionar a administrador a un miembro de una comunidad](TC Promocionar a administrador a un miembro de una comunidad)  
 [TC Quitar privilegios de administrador a un miembro de una comunidad](TC Quitar privilegios de administrador a un miembro de una comunidad)  
 + [Expulsar miembro](Expulsar-miembro)  
+[TC Expulsar miembro](Expulsar miembro)  
+[TC Expulsar miembro ya expulsado](Expulsar miembro ya expulsado)  
 + [Consultar reservas](Consultar-reservas-admin)  
 + [Cancelar reserva](Cancelar-reserva-admin)  
 
