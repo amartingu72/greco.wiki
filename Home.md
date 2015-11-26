@@ -83,8 +83,8 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Suscripción usuario nuevo a comunidad con validación-Valores límite](TC Suscripción usuario nuevo a comunidad con validación-Valores límite)  
 [TC Suscripción usuario existente a comunidad con validación](TC Suscripción usuario existente a comunidad con validación)  
 [TC Suscripción usuario existente a comunidad sin validación](TC Suscripción usuario existente a comunidad sin validación)  
-+ [Baja](Baja-de-miembro)
-[TC Baja de miembro][TC Baja de miembro]
++ [Baja](Baja-de-miembro)  
+[TC Baja de miembro](TC Baja de miembro)  
 + [Login](Login-de-miembro)
 + [Consultar disponibilidad](Consultar-disponibilidad)
 + [Seleccionar reserva candidata (cesta)](Seleccionar-reserva-candidata-(cesta))  
