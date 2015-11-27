@@ -98,7 +98,7 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Seleccionar reserva candidata básico](TC Seleccionar reserva candidata básico)  
 [TC Seleccionar reserva preservada por otro](TC Seleccionar reserva preservada por otro)  
 [TC Seleccionar reserva reservada por otro](TC Seleccionar reserva reservada por otro)  
-+ [Eliminar reserva candidata (cesta)](Eliminar-reserva-candidata)
++ [Eliminar reserva candidata (cesta)](Eliminar-reserva-candidata)  
 [TC Eliminar reserva candidata desde la cesta](TC Eliminar reserva candidata desde la cesta)  
 [TC Eliminar reserva candidata desde página de reserva](TC Eliminar reserva candidata desde página de reserva)  
 [TC Eliminar reserva candidata ya eliminada por un administrador](TC Eliminar reserva candidata ya eliminada por un administrador)  
