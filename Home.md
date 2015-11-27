@@ -112,7 +112,9 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Cancelar reserva](TC Cancelar reserva)  
 [TC Cancelar reserva eliminada por el administrador](TC Cancelar reserva eliminada por el administrador)  
 + [Histórico de mis reservas](Historico-de-mis-reservas)  
-[TC Comprobar histórico de reservas]()  
+[TC Comprobar histórico de reservas. 30 últimas](TC Comprobar histórico de reservas. 30 últimas)  
+[TC Comprobar histórico de reservas. Este mes](TC Comprobar histórico de reservas. Este mes)  
+[TC Comprobar histórico de reservas. Mes anterior](TC Comprobar histórico de reservas. Mes anterior)  
 + [Mensaje a administradores](Mensaje-a-administradores)    
 [TC Enviar mensaje a administradores](TC Enviar mensaje a administradores)  
 
@@ -146,4 +148,4 @@ Según la LSSI, la primera vez que se llame a la URL del sistema (site o consola
 * Chrome para Android.
 
 ### Testing manual
-Olvido de contraseña. Validar el envío de correo.
+Olvido de contraseña. Validar el envío de correo.c
