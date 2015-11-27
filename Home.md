@@ -112,6 +112,7 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Cancelar reserva](TC Cancelar reserva)  
 [TC Cancelar reserva eliminada por el administrador](TC Cancelar reserva eliminada por el administrador)  
 + [Histórico de mis reservas](Historico-de-mis-reservas)  
+[TC Comprobar histórico de reservas]()  
 + [Mensaje a administradores](Mensaje-a-administradores)    
 [TC Enviar mensaje a administradores](TC Enviar mensaje a administradores)  
 
