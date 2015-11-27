@@ -1,7 +1,7 @@
 **Precondiciones**  
 Un miembro de una comunidad a realizado y confirmado un reserva.
 
-NOTA: No es posible cancelar reservas vencidas.
+NOTA: No es posible cancelar reservas vencidas.KKKK
 
 **Flujo principal**  
 1. El miembro pulsa cancelar sobre la reserva.  
