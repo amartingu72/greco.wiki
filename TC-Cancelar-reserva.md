@@ -1,12 +1,7 @@
-**Precondiciones**  
-Un miembro de una comunidad a realizado y confirmado un reserva.
+**Precondiciones**
 
-NOTA: No es posible cancelar reservas vencidas.KKKK
+[TC Confirmar reservas](TC Confirmar reservas)  
 
-**Flujo principal**  
-1. El miembro pulsa cancelar sobre la reserva.  
-2. Solicita confirmación.  
-3. Elimina la reserva y muestra un mensaje con una descripción de la reserva eliminada.  
-
-**Poscondiciones**  
-Las unidades de reserva quedan liberadas para que otros miembros puedan utilizarlas.  
+**Pasos**  
+1. Seleccionamos la reserva confirmada y pulsamos cancelar. >> Aparece un mensaje indicando que la reserva ha sido cancelada, desaparece de la tabla de reservas confirmadas.  
+2. Pulsamos en reservas y buscasmos la reserva cancelada. >> Aparece como disponible.  
