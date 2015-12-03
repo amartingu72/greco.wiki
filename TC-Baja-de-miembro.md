@@ -1,6 +1,6 @@
 **Precondiciones**  
 
-Existe una comunidad con una suscripción aprobada.  
+Existe una comunidad con una suscripción aprobada con más de un administrador.
 
 [TC aprobar suscripción](TC aprobar suscripción)  
 
