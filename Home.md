@@ -85,6 +85,7 @@ _Nota: se prueba con los casos de prueba de suscripción (apartado Site)_
 [TC Suscripción usuario existente a comunidad sin validación](TC Suscripción usuario existente a comunidad sin validación)  
 + [Baja](Baja-de-miembro)  
 [TC Baja de miembro](TC Baja de miembro)  
+[TC Baja de miembro administrador único](TC Baja de miembro administrador único)  
 + [Login](Login-de-miembro)  
 [TC Login en site. Comunidad deshabilitada](TC Login en site. Comunidad deshabilitada)  
 [TC Login en site. Comunidad sin recurso creados](TC Login en site. Comunidad sin recurso creados)  
