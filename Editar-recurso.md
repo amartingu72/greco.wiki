@@ -11,7 +11,7 @@ El administrador podrá modificar los siguientes datos:
 + Descripción. Obligatorio. Límite 128 car. alfanuméricos.
 + Hora de inicio de desponibilidad.
 + Hora de fin de disponibilidad.
-+ Mínimo tiempo reservable. Este tiempo será la unidad de reserva (la reserva solicitada deberá ser múltiplo de esta cantidad).
++ Mínimo tiempo reservable. Este tiempo será la unidad de reserva (la reserva solicitada deberá ser múltiplo de esta cantidad). No puede ser inferior a 10 minutos.
 + Máximo tiempo reservable.
 + Unidad de tiempo máximo y mínimo. Será un valor seleccionable: horas o minutos.
 
