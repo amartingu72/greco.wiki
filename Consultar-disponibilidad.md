@@ -11,7 +11,7 @@ El usuario introduce los siguientes valores:
 + El sistema mostrará, para todos los recursos del tipo seleccionado, todos los intervalos de tiempo reservables (ver caso de uso [Editar recurso](Editar-recurso))
 
 Cada intervalo de tiempo tiene como amplitud la unidad mínima reservable. Empiezan en la primera hora disponible y son consecutivos hasta la hora de fin. 
-En ningún caso estarán disponibles para reservas intervalos cuya hora de fin sea anterior a la hora actual.
+En ningún caso estarán disponibles para reservas intervalos cuya hora de fin sea anterior a la hora actual aunque si el periodo en medio del cual esté la hora actual.
 
 Cada intervalo, además, deberá señalar de alguna manera su estado, que podrá ser:
 
