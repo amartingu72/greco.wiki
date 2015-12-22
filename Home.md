@@ -135,15 +135,6 @@ Según la LSSI, la primera vez que se llame a la URL del sistema (site o consola
 + Eliminar reservas antiguas.
 + Volcar reservas antiguas.
 
-##  Entorno
+##  Reset de base de datos.
 
-### Resoluciones 
-* 17' (1366x768)
-* 15' (1024x768)
-* 5' (móvil)
-
-### Exploradores
-* Firefox
-* Chrome
-* IE
-* Chrome para Android.
+[Script de reset](Script de reset). Deja una base de datos creada para ejecución de pruebas en la su situación inicial.
