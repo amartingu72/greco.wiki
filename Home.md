@@ -147,6 +147,3 @@ Según la LSSI, la primera vez que se llame a la URL del sistema (site o consola
 * Chrome
 * IE
 * Chrome para Android.
-
-### Testing manual
-Olvido de contraseña. Validar el envío de correo.c
