@@ -23,7 +23,8 @@ Se realizan las siguientes comprobaciones:
 + El usuario debe marcar obligatoriamente una opción que indique que está de acuerdo con los términos y condiciones para poder continuar.
 + Captcha válido.
 
-Damos de alta al  nuevo administrador.
+El sistema envía un correo a la cuenta indicada con el código de activación.
+El sistema solicita el código de activación para poder continuar. En esta pantalla deberá permitir el reenvío del código de activación.
 
 **Flujo alternativo 01:** El email ya existe.
 
@@ -34,4 +35,5 @@ Indicar que el email ya fue registrado anterioridad y solicitar que vuelva a la 
 Si al pulsar "Seguir" aparece una comprobación fallida, se queda en la misma página y muestra una lista con todos los errores detectados.
 
 **Pos condiciones**
-El sistema indicamos que se ha creado el usuario y ofrece la posibilidad de crear una comuninidad.
+El sistema indicamos que se ha creado el usuario y ofrece la posibilidad de crear una comunidad.
+Si el código de activación se hubiera introducido y el usuario abandona la sesión, tendrá ocasión de introducirlo en su primer intento de login.
