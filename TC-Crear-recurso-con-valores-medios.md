@@ -18,9 +18,9 @@ Crea un recursos con valores medios.
 **Pasos**  
 1. Accedemos a la consola con el usuario que crea la comunidad (ver precondiciones). >> Aparece la página de edición de la comunidad.  
 2. Pulsamos en el icono de añadir recurso. >> Aparece la página de nuevo recurso.  
-3. Pulsamos en volver >> Regresamos a la página de comunidad.
+3. Pulsamos en volver >> Regresamos a la página de comunidad.  
 4. Introducimos los siguientes valores indicados en parámetros y pulsamos "hecho" >> Volvemos a la página de edición de comunidad y observamos que aparece el recurso creado con un indicador de "+" que indica que el cambio solo se producirá cuando se pulse en guardar.  
 5. Pulsamos en el menú en "Mi cuenta". >> Accedemos a la edición de cuenta.  
 6. Pulsamos en el menú en "Mi comunidad". >> Accedemos a la edición de comunidad y comprobamos que el cambio en los recursos aún sigue pendiente.  
-7. Pulsamos en Guardar. >> Aparece un mensaje de confirmación del cambio y desaparece la marca de cambio pendiente de añadir.
+7. Pulsamos en Guardar. >> Aparece un mensaje de confirmación del cambio y desaparece la marca de cambio pendiente de añadir.  
 
