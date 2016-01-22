@@ -1,4 +1,4 @@
-** Precondiciones**  
+**Precondiciones**  
 Crear comunidad, asignar recursos y configurar como no disponible.  
 
 **Pasos**
