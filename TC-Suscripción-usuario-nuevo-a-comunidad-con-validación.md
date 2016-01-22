@@ -2,7 +2,7 @@
 Existe una comunidad disponible con, al menos, un recurso configurado, disponible, al menos, un día de la semana. La comunidad debe estar configurada de manera que el tipo de suscripción sea "con aprobación de un administrador".  
 
 **Pasos**  
-1. Un usuario no registrado en el sistema accede al site de comunidad y pulsa Empezamos. >> Aparece la página de suscripción en el paso 1. Comprobar que no es posible saltar pasos pulsando en las pestañas.  
+1. Un usuario no registrado en el sistema accede al site de comunidad y pulsa Suscríbete. >> Aparece la página de suscripción en el paso 1. Comprobar que no es posible saltar pasos pulsando en las pestañas.  
 2. Pulsamos volver.  >> Regresamos a la página de login del site.   
 3. Pulsamos "Empezamos". >> Aparece la página de suscripción en el paso 1.  
 4. Pulsamos Siguiente. >> El sistema  no permite avanzar sin poner email.   
